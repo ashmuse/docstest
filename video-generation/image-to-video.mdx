@@ -1,24 +1,34 @@
 ---
 title: "Image-to-video: animate a generated image"
 sidebarTitle: "Image-to-video"
-description: "Animate a generated image into a 5 or 10 second video clip on PornX using image-to-video with motion prompts and resolution matching."
+description: "Animate an existing PornX image with Comet or choose PornX images for Supernova references and frames. File uploads are unavailable in Video."
 keywords:
   - "image to video"
   - "animate"
   - "first frame"
 ---
 
-Image-to-Video takes an existing image and animates it. Clips can be 5 or 10 seconds long. A longer clip costs more tokens.
+Start with images already on PornX. The video image picker lets you choose from your creations, likes, and saved folders. You cannot upload files through the Video form. Supernova supports references and start or end frames. Comet uses one existing PornX image.
 
-## How to use it
+## Add images in Video
 
-1. Generate an image in the image generator
-2. Save the image to your gallery
-3. Open the video generator and start or open a Session
-4. Select **Image-to-Video**
-5. Select your image from the gallery
-6. Write a motion prompt describing what should move and how
-7. Click **Generate**
+Open [Video](https://pornx.co/video). To add a preset motion, open **Choose an action** on desktop or **Actions** in the mobile toolbar. Up to two actions can be selected. **Supernova** is the default.
+
+### References
+
+1. Select **References**, then open **Add Images**.
+2. Pick up to three existing PornX images from the picker.
+3. Add prompt details about the scene, movement, or camera, then choose the available settings and select **Generate video**.
+
+Reference images guide the clip's appearance. Use **Frames** when you want to define a specific opening or ending image.
+
+### Frames
+
+1. Select **Frames**.
+2. Choose an existing PornX image for **Start frame**, **End frame**, or both.
+3. If you set both frames, describe the movement between them. Then choose the available settings and select **Generate video**.
+
+For **Comet**, switch models in the desktop action picker or use the model control on mobile. Then choose one source image.
 
 ## What makes a good first frame
 
@@ -31,7 +41,7 @@ Not every image animates cleanly. These factors produce better results:
 
 ## Token cost
 
-Image-to-Video uses tokens. See [/premium](https://pornx.co/premium) for current rates.
+Check the token cost shown in Video before generating a clip.
 
 ## Common issues
 
@@ -51,10 +61,10 @@ Image-to-Video uses tokens. See [/premium](https://pornx.co/premium) for current
   <Card title="Video Prompting" icon="text" href="/video-generation/video-prompting">
     Motion and camera terms that produce consistent results.
   </Card>
-  <Card title="Enhanced Video" icon="sparkles" href="/video-generation/enhanced-video">
-    Upscale and sharpen the output after generation.
+  <Card title="Edit Video" icon="sparkles" href="/video-generation/enhanced-video">
+    Describe changes to an existing clip.
   </Card>
-  <Card title="Sessions" icon="folder" href="/video-generation/sessions">
-    Keep your video generations organized.
+  <Card title="Organize your videos" icon="folder" href="/video-generation/sessions">
+    Find your clips in My videos, Likes, and folders.
   </Card>
 </CardGroup>

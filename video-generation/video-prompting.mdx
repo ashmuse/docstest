@@ -5,7 +5,7 @@ description: "Write effective video prompts for PornX that control subject motio
 keywords: ["video prompt", "motion prompt", "camera movement", "animation"]
 ---
 
-Video prompts work differently from image prompts. The scene is already defined — by the first frame in Image-to-Video, or by the subject description in Text-to-Video. The prompt's job is to describe movement, not appearance.
+A video prompt tells PornX what happens over time. Describe the movement and camera direction, then add scene details where your text, images, or selected actions leave them open.
 
 ## Prompt structure for video
 
@@ -40,11 +40,14 @@ Keep it short. Four to eight terms produce more consistent results than long des
 
 **Good:** `walking slowly forward, slight sway in movement, camera pulls back steadily`
 
-## Image-to-Video vs Text-to-Video prompting
+## Adapt your prompt to your input
 
-**Image-to-Video** — the scene is fixed. Focus entirely on motion and camera. Don't redescribe the subject or setting.
+- **Text alone.** Describe the subject and setting, then add the movement and camera direction.
+- **References.** Describe the scene and what should move. The reference images guide how the subjects or scene look.
+- **Frames.** With a start frame, describe what happens after it. With an end frame, describe how the clip should reach it.
+- **Actions.** Use the prompt to add context or camera details to the selected actions.
 
-**Text-to-Video** — the scene is not fixed. Open with a brief subject and setting description, then move into motion and camera terms. See [Text-to-Video](/video-generation/text-to-video).
+See [Text-to-Video](/video-generation/text-to-video) and [Image-to-Video](/video-generation/image-to-video).
 
 ## Tips
 

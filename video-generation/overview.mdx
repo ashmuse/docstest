@@ -1,11 +1,16 @@
 ---
 title: "How AI video generation works on PornX"
 sidebarTitle: "Overview"
-description: "Understand how PornX video generation works, including image-to-video, text-to-video, enhanced video, and session-based project workflow."
-keywords: ["video", "video generation", "animate", "text to video", "image to video"]
+description: "Create a video on PornX with an action, a text prompt, reference images, or start and end frames. Learn when to use Supernova or Comet."
+keywords:
+  - "video"
+  - "video generation"
+  - "animate"
+  - "text to video"
+  - "image to video"
 ---
 
-Video generation takes an image and animates it, or generates a clip directly from a text prompt.
+On PornX, you can generate a clip from a text prompt or use images to guide the result. The input options depend on the model you choose.
 
 <Card title="Open the video generator" icon="video" horizontal href="https://pornx.co/video">
   Start on pornx.co.
@@ -13,36 +18,19 @@ Video generation takes an image and animates it, or generates a clip directly fr
 
 Learn more on pornx.co: [AI porn video generator](https://pornx.co/ai-porn-video-generator), [NSFW AI video generator](https://pornx.co/nsfw-ai-video-generator), [AI porn videos](https://pornx.co/ai-porn-videos).
 
-The primary path is image-first: generate a strong first frame in the image generator, then animate it.
+## Start in the video workspace
 
-## Two paths to video
+1. Open [Video](https://pornx.co/video). On desktop, **Choose an action** at the top of the form opens the action picker. The form opens with **Supernova** selected.
+2. Select up to two actions, or keep **No action** to describe the clip yourself. On desktop, you can also switch models in the picker. On mobile, use **Actions** in the toolbar and switch models with the model control or in **Video settings**. See [Video actions](/video-generation/actions-and-smooth-mode).
+3. To guide the clip with images, use one of Supernova's image modes. Open **Add Images** in **References** to select up to three existing PornX images. Switch to **Frames** to select a **Start frame**, an **End frame**, or both from the same picker. Comet takes one existing PornX image. The Video form only accepts images already on PornX. You can also leave the image inputs empty to start from text alone.
+4. Describe the scene, movement, or camera direction in the prompt. If you selected an action, the prompt is optional for Supernova and for Comet with a source image. See [Video prompting](/video-generation/video-prompting).
+5. Set the available video options, review the cost shown, and select **Generate video**.
 
-**Image-to-Video (recommended)**
-Generate an image, then animate it. This gives you control over the first frame before
-committing to a video generation. Image-to-Video clips can be 5 or 10 seconds long. Text-to-Video clips are 5 seconds.
+Find your clips under **My videos**. Use [folders](/video-generation/sessions) to group related clips.
 
-**Text-to-Video**
-Write a prompt and generate a clip directly, without a first frame. Faster to start, but less control over the exact composition and character details.
+## Edit an existing clip
 
-## The generation loop
-
-<Steps>
-  <Step title="Generate a first frame">
-    Use the image generator. Compose the shot carefully — camera angle, character position, and lighting in the first frame carry through to the video. See [Create your video](/video-generation/create-your-video).
-  </Step>
-  <Step title="Open a video session">
-    Start a new Session in the video generator. Sessions keep your generations grouped so you can manage multiple concepts separately. See [Sessions](/video-generation/sessions).
-  </Step>
-  <Step title="Select your path">
-    Choose Image-to-Video to animate your first frame, or Text-to-Video to generate from a prompt directly.
-  </Step>
-  <Step title="Write a motion prompt">
-    Describe the movement and action you want, not just the scene. See [Video Prompting](/video-generation/video-prompting).
-  </Step>
-  <Step title="Set resolution and generate">
-    Pick a resolution that matches your first frame. Click **Generate** and wait for the clip to render.
-  </Step>
-</Steps>
+With Premium, open one of your finished clips and use [Edit Video](/video-generation/enhanced-video) to describe the changes you want. The experimental editor creates a separate private result, regenerates the audio, and keeps the original.
 
 ## What affects video output
 
@@ -51,19 +39,18 @@ Write a prompt and generate a clip directly, without a first frame. Faster to st
 | First frame | Sets the starting composition and character | [Create your video](/video-generation/create-your-video) |
 | Motion prompt | Describes movement, action, and camera | [Video Prompting](/video-generation/video-prompting) |
 | Resolution | Controls output dimensions | [Image-to-Video](/video-generation/image-to-video) |
-| Session | Groups related generations | [Sessions](/video-generation/sessions) |
-| Enhanced Video | Upscales and sharpens the output | [Enhanced Video](/video-generation/enhanced-video) |
+| Folders | Group related clips | [Organize your videos](/video-generation/sessions) |
 
 ## Token cost
 
-Video generation uses tokens. Enhanced Video uses additional tokens. See [/premium](https://pornx.co/premium) for current rates.
+Check the token cost shown in Video before generating or editing a clip.
 
 <CardGroup cols={2}>
   <Card title="Create Your Video" icon="film" href="/video-generation/create-your-video">
     Step-by-step: from first frame to finished video.
   </Card>
-  <Card title="Sessions" icon="folder" href="/video-generation/sessions">
-    Keep your video generations organized.
+  <Card title="Organize your videos" icon="folder" href="/video-generation/sessions">
+    Find your clips in My videos, Likes, and folders.
   </Card>
   <Card title="Text-to-Video" icon="text" href="/video-generation/text-to-video">
     Generate a clip directly from a prompt.

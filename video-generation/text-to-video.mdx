@@ -9,11 +9,10 @@ Text-to-Video generates a clip from a prompt alone. Use it when you want to move
 
 ## How to use it
 
-1. Open the video generator and start or open a Session
-2. Select **Text-to-Video**
-3. Write a prompt describing the subject, setting, and motion
-4. Select a resolution
-5. Click **Generate**
+1. Open [Video](https://pornx.co/video). Supernova is selected when you open the form.
+2. Keep **No action** for a prompt-only setup, or open **Choose an action** on desktop or **Actions** on mobile to add up to two actions. To switch to Comet, use the desktop picker or the model control on mobile, which may be inside **Video settings**.
+3. Leave the image inputs empty. Write a prompt describing the subject, setting, and motion. With Supernova, you can also generate from a selected action alone.
+4. Choose from the settings shown for your model, review the cost, and select **Generate video**.
 
 ## Writing a prompt for Text-to-Video
 
@@ -27,26 +26,19 @@ Without a first frame the model makes its own composition decisions. The more sp
 
 See [Video Prompting](/video-generation/video-prompting) for a full breakdown of motion and camera terms.
 
-## When to use Text-to-Video vs Image-to-Video
+## When to add images
 
-|  | Text-to-Video | Image-to-Video |
-| --- | --- | --- |
-| Speed | Faster to start | Requires a first frame |
-| Composition control | Low — model decides | High — you set the frame |
-| Character consistency | Variable | Consistent with first frame |
-| Best for | Quick experiments, abstract scenes | Specific characters, precise shots |
-
-If character accuracy and composition matter, generate a first frame and use Image-to-Video instead. See [Workflow](/video-generation/create-your-video).
+Start with text alone when you want to describe the scene in the prompt. If you have images that should guide how it looks, use Supernova's **References**. To set the opening or closing image, use **Frames**. See [Image-to-Video](/video-generation/image-to-video).
 
 ## Token cost
 
-Text-to-Video uses tokens. See [/premium](https://pornx.co/premium) for current rates.
+Check the token cost shown in Video before generating a clip.
 
 ## Common issues
 
 <AccordionGroup>
   <Accordion title="The character doesn't look consistent across the clip">
-    Text-to-Video has no reference frame, so character appearance can drift. If consistency matters, switch to Image-to-Video with a generated first frame.
+    Text-to-Video has no reference frame, so character appearance can drift. If consistency matters, add a reference image or set a **Start frame** with Supernova.
   </Accordion>
 
   <Accordion title="There's no visible motion in the output">
