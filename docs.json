@@ -172,7 +172,6 @@
           {
             "group": "More",
             "pages": [
-              "help-section/community-guidelines",
               "more/support",
               "more/legal-and-policies"
             ]
@@ -184,27 +183,47 @@
         "groups": [
           {
             "group": "Overview",
-            "pages": []
+            "pages": [
+              "trust-and-safety",
+              "trust-and-safety/principles",
+              "trust-and-safety/commitments"
+            ]
           },
           {
             "group": "Policies",
-            "pages": []
+            "pages": [
+              "help-section/community-guidelines",
+              "trust-and-safety/age-and-access",
+              "trust-and-safety/real-people-and-copyright"
+            ]
           },
           {
             "group": "Moderation",
-            "pages": []
+            "pages": [
+              "trust-and-safety/how-moderation-works",
+              "trust-and-safety/blocked-prompts",
+              "trust-and-safety/appeals"
+            ]
           },
           {
             "group": "Reporting",
-            "pages": []
+            "pages": [
+              "trust-and-safety/report-or-remove-content"
+            ]
           },
           {
             "group": "Your account",
-            "pages": []
+            "pages": [
+              "trust-and-safety/safety-and-privacy-controls",
+              "trust-and-safety/getting-support",
+              "trust-and-safety/your-data"
+            ]
           },
           {
             "group": "Contact",
-            "pages": []
+            "pages": [
+              "trust-and-safety/contact"
+            ]
           }
         ]
       }
