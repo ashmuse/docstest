@@ -178,6 +178,35 @@
             ]
           }
         ]
+      },
+      {
+        "tab": "Trust & Safety",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": []
+          },
+          {
+            "group": "Policies",
+            "pages": []
+          },
+          {
+            "group": "Moderation",
+            "pages": []
+          },
+          {
+            "group": "Reporting",
+            "pages": []
+          },
+          {
+            "group": "Your account",
+            "pages": []
+          },
+          {
+            "group": "Contact",
+            "pages": []
+          }
+        ]
       }
     ]
   },
